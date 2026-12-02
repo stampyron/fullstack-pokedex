@@ -1,0 +1,27 @@
+node_modules/
+.next/
+dist/
+out/
+build/
+coverage/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Tooling
+*.tsbuildinfo
+.vercel/
+
+# OS
+.DS_Store
+Thumbs.db
